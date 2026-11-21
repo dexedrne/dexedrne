@@ -114,14 +114,14 @@ free, for everyone. no patreon, no early-access tiers, no paywalled builds, no g
 <td width="50%" valign="top">
 <img src="img/roxas-may-cry.webp" alt="Roxas May Cry" width="100%">
 <br><b>Roxas May Cry</b><br>
-kingdom hearts ii final mix as roxas, played all the way to the end: the late game, the world that never was and the ending finished and fixed, plus the ps2 version's extra fights and rules brought back. four modes (critical, less than nothing, xion knows best, xion always cries), an in-game settings menu with cheats, and switch between roxas and xion whenever you want, plus the postgame.<br>
+kingdom hearts ii final mix as roxas, played all the way to the end: the late game, the world that never was, the ending and the postgame finished and fixed, the ps2 version's extra fights and rules brought back, and the holo-missions repaired. four modes (critical, less than nothing, xion knows best, xion always cries), an in-game settings menu with cheats (infinite hp, mp and drive, exp and drop multipliers), and switch between roxas and xion whenever you want.<br>
 <a href="https://github.com/dexedrne/roxas-may-cry">build it from your own game</a>
 </td>
 <td width="50%" valign="top">
 <img src="img/xion-always-cries.webp" alt="Xion Always Cries" width="100%">
 <br><b>Xion Always Cries</b><br>
-the xion side: xion playable in roxas's place, on his skeleton and moves, with her own hud faces, menu names and battle voice, hooded or not. two modes of her own: xion knows best (critical rules) and xion always cries (less than nothing rules). an hd xion built from your own copy of kingdom hearts iii is next.<br>
-coming soon
+the xion side, built into roxas may cry: xion playable in roxas's place, on his skeleton and moves, with her own menu names and battle voice, hooded or not, and two modes of her own: xion knows best (critical rules) and xion always cries (less than nothing rules). add the hd xion from your own copy of kingdom hearts iii with one extra build step.<br>
+<a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion">add her from your own kh3</a>
 </td>
 </tr>
 </table>
@@ -138,7 +138,8 @@ out now, all public:
 
 in progress:
 
-- [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios) (work in progress): the native Days port brought to iPhone and iPad, dual screens, touch and controllers
+- [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios) (work in progress): the native Days port brought to iPhone and iPad, dual screens, touch and controllers. it already runs on the phone at full speed; getting the picture on screen is next
+- [KH2 Progress Flag Compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler) (improving): turns kh2's progress flags into readable scripts and back, so story fixes can be shared as text instead of binary patches
 
 ### the crew in 3d, free to use
 
