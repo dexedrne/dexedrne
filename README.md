@@ -114,7 +114,7 @@ free, for everyone. no patreon, no early-access tiers, no paywalled builds, no g
 <td width="50%" valign="top">
 <img src="img/roxas-may-cry.webp" alt="Roxas May Cry" width="100%">
 <br><b>Roxas May Cry</b><br>
-kingdom hearts ii final mix as roxas, played all the way to the end: the late game, the world that never was, the ending and the postgame finished and fixed, the ps2 version's extra fights and rules brought back. new in 1.2.3: the holo-missions, the three missions on the computer in merlin's house, work from start to finish with their replays and rewards. four modes (critical, less than nothing, xion knows best, xion always cries), an in-game settings menu with cheats (infinite hp, mp and drive, exp and drop multipliers), and switch between roxas and xion whenever you want.<br>
+kingdom hearts ii final mix as roxas, played all the way to the end: the late game, the world that never was, the ending and the postgame finished and fixed, the ps2 version's extra fights and rules brought back. the holo-missions work from start to finish with their replays and rewards. four modes (critical, less than nothing, xion knows best, xion always cries), an in-game settings menu with cheats (infinite hp, mp and drive, exp and drop multipliers), and four playable looks, roxas, hd xion, hooded xion and axel, each with its own hud face, switched at save points or in the cheats menu; cutscenes keep roxas. new in 1.2.7: three title screens, roxas may cry, xion always cries and axel won't cry, switched live with r3 or f7, each with a title and logo i painted.<br>
 <a href="https://github.com/dexedrne/roxas-may-cry">build it from your own game</a>
 </td>
 <td width="50%" valign="top">
@@ -131,7 +131,7 @@ the xion side, built into roxas may cry: xion playable in roxas's place, on his 
 <td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it"><img src="img/kh-holo.webp" alt="An old beige computer on a workbench at dusk, a glowing blue disc over the keyboard" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it">holo-missions</a></td>
 <td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it"><img src="img/kh-modes.webp" alt="Four pale blue ice cream bars and a bare stick on a stone ledge at sunset" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it">four modes</a></td>
 <td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it"><img src="img/kh-settings.webp" alt="Brass gears behind a glowing clock face, an open notebook of gear sketches" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it">settings menu and cheats</a></td>
-<td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion"><img src="img/kh-switch.webp" alt="A stone ledge split between sunset and moonlight: an ice cream bar, a folded black coat, a seashell" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion">switch roxas and xion</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion"><img src="img/kh-switch.webp" alt="A stone ledge split between sunset and moonlight: an ice cream bar, a folded black coat, a seashell" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion">switch roxas, xion and axel</a></td>
 </tr>
 </table>
 
@@ -139,7 +139,7 @@ pc, installed with the [openkh](https://github.com/OpenKH/OpenKh) mods manager. 
 
 out now, all public:
 
-- [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry) 1.2.3: the Roxas campaign played to the end, now with the Holo-Missions, built on your PC from your own game files
+- [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry) 1.2.7: the Roxas campaign played to the end, now with three title screens and Roxas, Xion and Axel looks, built on your PC from your own game files
 - [NMC Fixed](https://github.com/dexedrne/NMC-Fixed): the original Nobody May Cry mod with every fix and addition, for the Steam version through OpenKH
 - [Nobody May Cry: Recompiled](https://github.com/dexedrne/nmc-recomp): the game and the mod recompiled to run natively on iPhone, macOS and Linux
 - [nmc-decomposed](https://github.com/dexedrne/nmc-decomposed): the mod as readable patches, rebuilt from your own copy of the game
@@ -147,7 +147,7 @@ out now, all public:
 
 in progress:
 
-- [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios) (work in progress): the native Days port brought to iPhone and iPad, dual screens, touch and controllers. it already runs on the phone at full speed; getting the picture on screen is next
+- [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios) (work in progress): the native Days port brought to iPhone and iPad, single screen, DualSense and Switch Pro controllers, touch controls (auto, on or off), the HD cutscenes, 60 to 120 fps
 - [KH2 Progress Flag Compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler) (improving): turns kh2's progress flags into readable scripts and back, so story fixes can be shared as text instead of binary patches
 
 ### the crew in 3d, free to use
