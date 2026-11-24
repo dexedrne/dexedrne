@@ -115,7 +115,7 @@ free, for everyone. no patreon, no early-access tiers, no paywalled builds, no g
 <table>
 <tr>
 <td valign="top">
-<img src="img/roxas-may-cry.webp" alt="Roxas May Cry" width="100%">
+<p align="center"><img src="img/roxas-may-cry-title.webp" alt="Roxas May Cry: Roxas walking into the sea, a watercolor by dexedrne" width="320"></p>
 <br><b>Roxas May Cry</b><br>
 kingdom hearts ii final mix played all the way to the end as roxas, xion or axel: the late game, the world that never was, the ending and the postgame finished and fixed, the ps2 version's extra fights and rules brought back. the holo-missions work from start to finish with their replays and rewards. three title screens, roxas may cry, xion knows best and axel won't cry, each with a painting and logo i drew, switched live with r3 or f7. four playable looks, roxas, hd xion, hooded xion and axel, each with its own hud face, switched at save points or in the cheats menu; cutscenes keep roxas. two modes (critical and less than nothing) and an in-game settings menu with cheats (infinite hp, mp and drive, exp and drop multipliers).<br>
 <a href="https://github.com/dexedrne/roxas-may-cry">build it from your own game</a>
