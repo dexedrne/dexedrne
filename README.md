@@ -114,17 +114,11 @@ free, for everyone. no patreon, no early-access tiers, no paywalled builds, no g
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 <img src="img/roxas-may-cry.webp" alt="Roxas May Cry" width="100%">
 <br><b>Roxas May Cry</b><br>
-kingdom hearts ii final mix as roxas, played all the way to the end: the late game, the world that never was, the ending and the postgame finished and fixed, the ps2 version's extra fights and rules brought back. the holo-missions work from start to finish with their replays and rewards. two modes (critical and less than nothing), an in-game settings menu with cheats (infinite hp, mp and drive, exp and drop multipliers), and four playable looks, roxas, hd xion, hooded xion and axel, each with its own hud face, switched at save points or in the cheats menu; cutscenes keep roxas. new in 1.2.7: three title screens, roxas may cry, xion knows best and axel won't cry, switched live with r3 or f7, each with a title and logo i painted.<br>
+kingdom hearts ii final mix played all the way to the end as roxas, xion or axel: the late game, the world that never was, the ending and the postgame finished and fixed, the ps2 version's extra fights and rules brought back. the holo-missions work from start to finish with their replays and rewards. three title screens, roxas may cry, xion knows best and axel won't cry, each with a painting and logo i drew, switched live with r3 or f7. four playable looks, roxas, hd xion, hooded xion and axel, each with its own hud face, switched at save points or in the cheats menu; cutscenes keep roxas. two modes (critical and less than nothing) and an in-game settings menu with cheats (infinite hp, mp and drive, exp and drop multipliers).<br>
 <a href="https://github.com/dexedrne/roxas-may-cry">build it from your own game</a>
-</td>
-<td width="50%" valign="top">
-<img src="img/xion-always-cries.webp" alt="Xion Knows Best" width="100%">
-<br><b>Xion Knows Best</b><br>
-the xion side, built into roxas may cry: xion playable in roxas's place, on his skeleton and moves, with her own menu names and battle voice, hooded or not, with her own modes. add the hd xion from your own copy of kingdom hearts iii with one extra build step.<br>
-<a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion">add her from your own kh3</a>
 </td>
 </tr>
 </table>
@@ -132,7 +126,7 @@ the xion side, built into roxas may cry: xion playable in roxas's place, on his 
 <table>
 <tr>
 <td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it"><img src="img/kh-holo.webp" alt="An old beige computer on a workbench at dusk, a glowing blue disc over the keyboard" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it">holo-missions</a></td>
-<td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it"><img src="img/kh-modes.webp" alt="Four pale blue ice cream bars and a bare stick on a stone ledge at sunset" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it">four modes</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it"><img src="img/kh-modes.webp" alt="Four pale blue ice cream bars and a bare stick on a stone ledge at sunset" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it">two modes</a></td>
 <td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it"><img src="img/kh-settings.webp" alt="Brass gears behind a glowing clock face, an open notebook of gear sketches" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#whats-in-it">settings menu and cheats</a></td>
 <td width="25%" align="center" valign="top"><a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion"><img src="img/kh-switch.webp" alt="A stone ledge split between sunset and moonlight: an ice cream bar, a folded black coat, a seashell" width="100%"></a><br><a href="https://github.com/dexedrne/roxas-may-cry#optional-hd-xion">switch roxas, xion and axel</a></td>
 </tr>
@@ -142,7 +136,7 @@ pc, installed with the [openkh](https://github.com/OpenKH/OpenKh) mods manager. 
 
 out now, all public:
 
-- [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry) 1.2.7: the Roxas campaign played to the end, now with three title screens and Roxas, Xion and Axel looks, built on your PC from your own game files
+- [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry): the Roxas campaign played to the end as Roxas, Xion or Axel, with three title screens, built on your PC from your own game files
 - [NMC Fixed](https://github.com/dexedrne/NMC-Fixed): the original mod with every fix and addition, for the Steam version through OpenKH
 - [KH2 iOS Port (mod friendly)](https://github.com/dexedrne/nmc-recomp): the game and the mod recompiled to run natively on iPhone, macOS and Linux
 - [nmc-decomposed](https://github.com/dexedrne/nmc-decomposed): the mod as readable patches, rebuilt from your own copy of the game
