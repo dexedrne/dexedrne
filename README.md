@@ -109,6 +109,9 @@ spidertag and radpayne run on [react-three-game](https://prnth.com/react-three-g
 
 free, for everyone. no patreon, no early-access tiers, no paywalled builds, no gatekeeping.
 
+> **a note from me**<br>
+> i've burnt an unbelievable amount of time, money and my own health grinding this out. whether or not anyone enjoys it, it's here, it's available, and it's free. no paywall, no early access. people deserve to enjoy it without being obligated to pay for something that was always one obvious github search away. thanks for playing.
+
 <table>
 <tr>
 <td width="50%" valign="top">
