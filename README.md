@@ -10,57 +10,70 @@ i dont believe in gatekeeping
 
 all free, in the browser, keyboard or controller.
 
-<a href="https://shitbox.vyvanse.beer"><img src="https://vyvanse.beer/img/art/shitbox.webp" alt="SHITBOX" width="300"></a>
-
-[**SHITBOX**](https://shitbox.vyvanse.beer): a tired 1993 four-door, a real five-speed and $25 to your name. odd jobs, a mountain pass, the city up the highway. online cruising with up to ten.
-
-<a href="https://saloon.cards"><img src="https://vyvanse.beer/img/art/saloon.webp" alt="SALOON" width="300"></a>
-
-[**SALOON**](https://saloon.cards): hold'em in a western saloon, solo against all seven or online with friends. play chips only.
-
-<a href="https://spidertag.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radrun-cast2.webp" alt="SPIDERTAG" width="300"></a>
-
-[**SPIDERTAG**](https://spidertag.vyvanse.beer) (formerly radrun): web-slinger tag on the neon rooftops. tag a friend online or bots, best of three. [source](https://github.com/dexedrne/radrun)
-
-<a href="https://radpayne.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radpayne-cast2.webp" alt="RadPayne" width="300"></a>
-
-[**RadPayne**](https://radpayne.vyvanse.beer): bullet-time noir shooter with the radbros, told in rhyming comic panels. the harder retardio cut is [RetardioPayne](https://retardiopayne.vyvanse.beer). [source](https://github.com/dexedrne/radpayne)
-
-<a href="https://radzombies.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radzombies-cast2.webp" alt="RadZombies" width="300"></a>
-
-[**RadZombies**](https://radzombies.vyvanse.beer) (early): radbros vs the dead. board up the windows, buy guns, last the rounds. solo, bots, four online or split screen. retardios only: [ZombieTardio](https://zombietardio.vyvanse.beer).
-
-<a href="https://radtap.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radtap.webp" alt="RADTAP" width="300"></a>
-
-[**RADTAP**](https://radtap.vyvanse.beer): rhythm game with the crew on stage. eight songs, four lanes or seven, or two thumbs on a phone.
-
-<a href="https://radbrawl.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radbrawl.webp" alt="RADBRAWL" width="300"></a>
-
-[**RADBRAWL**](https://radbrawl.vyvanse.beer): platform fighter on a wet neon rooftop, up to four on one screen. the one-on-one cut is [RAD FIGHTER](https://radfighter.vyvanse.beer).
-
-<a href="https://rbgo.vyvanse.beer"><img src="https://vyvanse.beer/img/art/rbgo-cast2.webp" alt="RBGO" width="300"></a>
-
-[**RBGO**](https://rbgo.vyvanse.beer) (early): radbros vs radbros, plant the bomb or defuse it in a desert bazaar. 2v2 online or up to five a side with bots.
-
-<a href="https://radops.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radops-cast2.webp" alt="RadOps" width="300"></a>
-
-[**RadOps**](https://radops.vyvanse.beer) (early): team deathmatch in a cul-de-sac, 4v4 or 5v5 online, bots fill the empty seats. first to 50.
-
-<a href="https://radbonk.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radbonk.webp" alt="RADBONK" width="300"></a>
-
-[**RADBONK**](https://radbonk.vyvanse.beer): survivor-like in a dark forest and a desert past the boss portal. auto-fire, pick upgrades, outlast the waves.
-
-<a href="https://radquest.vyvanse.beer"><img src="img/radquest.webp" alt="RadQuest" width="300"></a>
-
-[**RadQuest**](https://radquest.vyvanse.beer) (demo): a little radbro village at dusk to walk around in. tech demo.
-
-<a href="https://radcraft.vyvanse.beer"><img src="img/radcraft.webp" alt="RADCRAFT" width="300"></a>
-
-[**RADCRAFT**](https://radcraft.vyvanse.beer) (early): voxel sandbox with the radbros and radcats. dig, build, farm, craft four tiers of tools and armour, tame a radcat.
-
-<a href="https://brogate.vyvanse.beer"><img src="img/brogate.webp" alt="BROGATE" width="300"></a>
-
-[**BROGATE**](https://brogate.vyvanse.beer) (early): turn-based party rpg with a radbro squad in tallow, a river city of candles and paperwork.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://shitbox.vyvanse.beer"><img src="https://vyvanse.beer/img/art/shitbox.webp" alt="SHITBOX" width="200"></a><br>
+      <a href="https://shitbox.vyvanse.beer"><strong>SHITBOX</strong></a>: a tired 1993 four-door, a real five-speed and $25 to your name. odd jobs, a mountain pass, the city up the highway. online cruising with up to ten.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://saloon.cards"><img src="https://vyvanse.beer/img/art/saloon.webp" alt="SALOON" width="200"></a><br>
+      <a href="https://saloon.cards"><strong>SALOON</strong></a>: hold'em in a western saloon, solo against all seven or online with friends. play chips only.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://spidertag.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radrun-cast2.webp" alt="SPIDERTAG" width="200"></a><br>
+      <a href="https://spidertag.vyvanse.beer"><strong>SPIDERTAG</strong></a> (formerly radrun): web-slinger tag on the neon rooftops. tag a friend online or bots, best of three. <a href="https://github.com/dexedrne/radrun">source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://radpayne.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radpayne-cast2.webp" alt="RadPayne" width="200"></a><br>
+      <a href="https://radpayne.vyvanse.beer"><strong>RadPayne</strong></a>: bullet-time noir shooter with the radbros, told in rhyming comic panels. the harder retardio cut is <a href="https://retardiopayne.vyvanse.beer">RetardioPayne</a>. <a href="https://github.com/dexedrne/radpayne">source</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://radzombies.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radzombies-cast2.webp" alt="RadZombies" width="200"></a><br>
+      <a href="https://radzombies.vyvanse.beer"><strong>RadZombies</strong></a> (early): radbros vs the dead. board up the windows, buy guns, last the rounds. solo, bots, four online or split screen. retardios only: <a href="https://zombietardio.vyvanse.beer">ZombieTardio</a>.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://radtap.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radtap.webp" alt="RADTAP" width="200"></a><br>
+      <a href="https://radtap.vyvanse.beer"><strong>RADTAP</strong></a>: rhythm game with the crew on stage. eight songs, four lanes or seven, or two thumbs on a phone.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://radbrawl.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radbrawl.webp" alt="RADBRAWL" width="200"></a><br>
+      <a href="https://radbrawl.vyvanse.beer"><strong>RADBRAWL</strong></a>: platform fighter on a wet neon rooftop, up to four on one screen. the one-on-one cut is <a href="https://radfighter.vyvanse.beer">RAD FIGHTER</a>.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://rbgo.vyvanse.beer"><img src="https://vyvanse.beer/img/art/rbgo-cast2.webp" alt="RBGO" width="200"></a><br>
+      <a href="https://rbgo.vyvanse.beer"><strong>RBGO</strong></a> (early): radbros vs radbros, plant the bomb or defuse it in a desert bazaar. 2v2 online or up to five a side with bots.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://radops.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radops-cast2.webp" alt="RadOps" width="200"></a><br>
+      <a href="https://radops.vyvanse.beer"><strong>RadOps</strong></a> (early): team deathmatch in a cul-de-sac, 4v4 or 5v5 online, bots fill the empty seats. first to 50.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://radbonk.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radbonk.webp" alt="RADBONK" width="200"></a><br>
+      <a href="https://radbonk.vyvanse.beer"><strong>RADBONK</strong></a>: survivor-like in a dark forest and a desert past the boss portal. auto-fire, pick upgrades, outlast the waves.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://radquest.vyvanse.beer"><img src="img/radquest.webp" alt="RadQuest" width="200"></a><br>
+      <a href="https://radquest.vyvanse.beer"><strong>RadQuest</strong></a> (demo): a little radbro village at dusk to walk around in. tech demo.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://radcraft.vyvanse.beer"><img src="img/radcraft.webp" alt="RADCRAFT" width="200"></a><br>
+      <a href="https://radcraft.vyvanse.beer"><strong>RADCRAFT</strong></a> (early): voxel sandbox with the radbros and radcats. dig, build, farm, craft four tiers of tools and armour, tame a radcat.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://brogate.vyvanse.beer"><img src="img/brogate.webp" alt="BROGATE" width="200"></a><br>
+      <a href="https://brogate.vyvanse.beer"><strong>BROGATE</strong></a> (early): turn-based party rpg with a radbro squad in tallow, a river city of candles and paperwork.
+    </td>
+  </tr>
+</table>
 
 spidertag and radpayne run on [react-three-game](https://prnth.com/react-three-game/) by prnth. the miladys in them (and the villagers coming to radquest, remilio included) are [pockit](https://github.com/prnthh/Pockit) miladys by prnth, used with his permission.
 
