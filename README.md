@@ -59,8 +59,8 @@ all free, in the browser, keyboard or controller.
       <a href="https://radbonk.vyvanse.beer"><strong>RADBONK</strong></a>: survivor-like in a dark forest and a desert past the boss portal. auto-fire, pick upgrades, outlast the waves.
     </td>
     <td width="33%" valign="top">
-      <a href="https://radquest.vyvanse.beer"><img src="img/radquest.webp" alt="RadQuest" width="200"></a><br>
-      <a href="https://radquest.vyvanse.beer"><strong>RadQuest</strong></a> (demo): a little radbro village at dusk to walk around in. tech demo.
+      <a href="https://radquest.vyvanse.beer"><img src="https://vyvanse.beer/img/art/radquest.webp" alt="RadQuest" width="200"></a><br>
+      <a href="https://radquest.vyvanse.beer"><strong>RadQuest</strong></a> (early): village rpg starring #652. rad hamlet at dusk, villagers with work for you, dungeons with bosses and the long road out to fallowmere. skills to train and a companion to bring along.
     </td>
     <td width="33%" valign="top">
       <a href="https://radcraft.vyvanse.beer"><img src="img/radcraft.webp" alt="RADCRAFT" width="200"></a><br>
