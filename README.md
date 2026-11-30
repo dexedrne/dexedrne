@@ -93,6 +93,7 @@ pc, installed with the [OpenKH](https://github.com/OpenKH/OpenKh) mods manager. 
 
 in progress:
 
+- **Friends May Cry Arena** is a KH2 Final Mix combat project with one-on-one Versus, combo-dummy practice, CPU matches, and a solo Riku ladder. i’m tuning movesets, rigs, and animation timing so each fighter feels the same in campaign and Arena. the Arena repo is private during development. the [KH2 runtime](https://github.com/dexedrne/nmc-recomp) is public.
 - [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios): the native Days port on iPhone and iPad, single screen, DualSense and Switch Pro controllers, touch controls, HD cutscenes, 60 to 120 fps
 - [KH2 Progress Flag Compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler): turns kh2's progress flags into readable scripts and back
 - [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter): bring a PS2 (PCSX2) Final Mix save into the Steam version
