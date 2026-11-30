@@ -83,8 +83,8 @@ free, no patreon, no early access.
 
 <p align="center"><img src="img/roxas-may-cry-title.webp" alt="Roxas May Cry title art: Roxas walking into the sea" width="320"></p>
 
-**Roxas May Cry**: kingdom hearts ii final mix played to the end as roxas, xion or axel. the late game, the world that never was, the ending and the postgame, fixed. the holo-missions work start to finish. three title screens (roxas may cry, xion knows best, axel won't cry), switched live with r3 or f7. four looks, roxas, hd xion, hooded xion and axel, each with its own hud face, switched at save points or in the cheats menu; cutscenes keep roxas. critical and less than nothing, plus a settings menu with cheats. title art and logos by dexedrne.
-[download](https://rmc-download.dexedrne.workers.dev/roxasmaycry-1.2.9.zip) · [build it from your own game](https://github.com/dexedrne/roxas-may-cry)
+**Roxas May Cry** is roxas’s kingdom hearts ii final mix campaign, through the late game, the ending, and the postgame. version 1.3.0 lets you play as roxas or unhooded kh3 xion, both with roxas’s moveset. switch looks at save points or in the cheats menu. holo-missions, critical, and less than nothing are included.
+[download 1.3.0](https://rmc-download.dexedrne.workers.dev/roxasmaycry-1.3.0.zip) · [setup and source](https://github.com/dexedrne/roxas-may-cry)
 
 pc, installed with the [OpenKH](https://github.com/OpenKH/OpenKh) mods manager. no game files get passed around: the release makes the mod from the copy of the game you own.
 
@@ -93,7 +93,7 @@ pc, installed with the [OpenKH](https://github.com/OpenKH/OpenKh) mods manager. 
 
 in progress:
 
-- **Friends May Cry Arena** is a KH2 Final Mix combat project with one-on-one Versus, combo-dummy practice, CPU matches, and a solo Riku ladder. i’m tuning movesets, rigs, and animation timing so each fighter feels the same in campaign and Arena. the Arena repo is private during development. the [KH2 runtime](https://github.com/dexedrne/nmc-recomp) is public.
+- **Friends May Cry** is the separate project for the broader roster and arena, with one-on-one versus, combo-dummy practice, cpu matches, and a solo riku ladder. [project on github](https://github.com/dexedrne/friends-may-cry) · [source preview ZIP](https://vyvanse.beer/downloads/friends-may-cry-v0.1.0-source.zip)
 - [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios): the native Days port on iPhone and iPad, single screen, DualSense and Switch Pro controllers, touch controls, HD cutscenes, 60 to 120 fps
 - [KH2 Progress Flag Compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler): turns kh2's progress flags into readable scripts and back
 - [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter): bring a PS2 (PCSX2) Final Mix save into the Steam version
