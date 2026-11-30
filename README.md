@@ -93,7 +93,7 @@ pc, installed with the [OpenKH](https://github.com/OpenKH/OpenKh) mods manager. 
 
 in progress:
 
-- **Friends May Cry** is the separate project for the broader roster and arena, with one-on-one versus, combo-dummy practice, cpu matches, and a solo riku ladder. the arena pack requires the matching native runtime and your own game files. [arena pack](https://vyvanse.beer/downloads/friends-may-cry-v0.1.0-arena-pack.zip) · [project and install guide](https://github.com/dexedrne/friends-may-cry#install)
+- **Friends May Cry** has the friends are everything campaign and offline arena practice in its openkh preview for steam kh2. the native edition carries network versus, combo dummy, cpu matches, and solo riku. [openkh zip](https://vyvanse.beer/downloads/friends-may-cry-v0.1.0-openkh.zip) · [project and install guide](https://github.com/dexedrne/friends-may-cry#install-with-openkh)
 - [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios): the native Days port on iPhone and iPad, single screen, DualSense and Switch Pro controllers, touch controls, HD cutscenes, 60 to 120 fps
 - [KH2 Progress Flag Compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler): turns kh2's progress flags into readable scripts and back
 - [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter): bring a PS2 (PCSX2) Final Mix save into the Steam version
