@@ -93,7 +93,7 @@ pc, installed with the [OpenKH](https://github.com/OpenKH/OpenKh) mods manager. 
 
 in progress:
 
-- **Friends May Cry** has the friends are everything campaign and offline arena practice in its openkh preview for steam kh2. the native edition carries network versus, combo dummy, cpu matches, and solo riku. [openkh zip](https://vyvanse.beer/downloads/friends-may-cry-v0.1.3-openkh.zip) · [project and install guide](https://github.com/dexedrne/friends-may-cry#install-with-openkh)
+- **Friends May Cry** adds playable Xion and Axel, character switching, and Arena to the full Roxas May Cry campaign. the Windows OpenKH build includes Practice, Combo Dummy, and Network Versus setup. [OpenKH ZIP](https://vyvanse.beer/downloads/friends-may-cry-v0.1.4-openkh.zip) · [install guide](https://github.com/dexedrne/friends-may-cry#install-with-openkh) · [Arena development](https://github.com/dexedrne/kh-arena)
 - [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios): the native Days port on iPhone and iPad, single screen, DualSense and Switch Pro controllers, touch controls, HD cutscenes, 60 to 120 fps
 - [KH2 Progress Flag Compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler): turns kh2's progress flags into readable scripts and back
 - [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter): bring a PS2 (PCSX2) Final Mix save into the Steam version
