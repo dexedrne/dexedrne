@@ -77,6 +77,25 @@ all free, in the browser, keyboard or controller.
 
 spidertag and radpayne run on [react-three-game](https://prnth.com/react-three-game/) by prnth. the miladys in them (and the villagers coming to radquest, remilio included) are [pockit](https://github.com/prnthh/Pockit) miladys by prnth, used with his permission.
 
+### tools
+
+stuff i made because i kept running into the same problems building games on my phone and laptop.
+
+**phones and web games**
+
+- [raddeck](https://github.com/dexedrne/raddeck) · keep your games in one place and open them in rabby, metamask or phantom. [launch it](https://vyvanse.beer/raddeck/)
+- [icon fit](https://github.com/dexedrne/icon-fit) · see how your icon gets cropped and export the home screen sizes.
+- [return trip](https://github.com/dexedrne/return-trip) · see what changed when you switched to your wallet and came back.
+- [touch lab](https://github.com/dexedrne/touch-lab) · check missed taps and screen edges with [ghosttap and edge check](https://vyvanse.beer/tools/).
+- [iphone duo pwa fix](https://github.com/dexedrne/iphone-duo-pwa-fix) · a tiny script for the 84px bar on the unfolded screen.
+- [pwa launch check](https://github.com/dexedrne/pwa-launch-check) · find out which build your home screen icon actually opened.
+
+**terminal**
+
+- [heatguard](https://github.com/dexedrne/heatguard) · queue heavy jobs around your linux laptop’s temperature.
+- [agenttraffic](https://github.com/dexedrne/agenttraffic) · keep two coding sessions from working on the same files at once.
+- [git release privacy](https://github.com/dexedrne/git-release-privacy) · check git history, builds and zips for private terms before publishing.
+
 ### kingdom hearts mods
 
 free, no patreon, no early access.
