@@ -83,7 +83,6 @@ stuff i made because i kept running into the same problems building games on my 
 
 **phones and web games**
 
-- [raddeck](https://github.com/dexedrne/raddeck) · keep your games in one place and open them in rabby, metamask or phantom. [launch it](https://vyvanse.beer/raddeck/)
 - [icon fit](https://github.com/dexedrne/icon-fit) · see how your icon gets cropped and export the home screen sizes.
 - [return trip](https://github.com/dexedrne/return-trip) · see what changed when you switched to your wallet and came back.
 - [touch lab](https://github.com/dexedrne/touch-lab) · check missed taps and screen edges with [ghosttap and edge check](https://vyvanse.beer/tools/).
