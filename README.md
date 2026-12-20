@@ -101,8 +101,8 @@ free, no patreon, no early access.
 
 <p align="center"><img src="img/roxas-may-cry-title.webp" alt="Roxas May Cry title art: Roxas walking into the sea" width="320"></p>
 
-**Roxas May Cry** is roxas’s kingdom hearts ii final mix campaign, through the late game, the ending, and the postgame. version 1.3.0 lets you play as roxas or unhooded kh3 xion, both with roxas’s moveset. switch looks at save points or in the cheats menu. holo-missions, critical, and less than nothing are included.
-[download 1.3.0](https://rmc-download.dexedrne.workers.dev/roxasmaycry-1.3.0.zip) · [setup and source](https://github.com/dexedrne/roxas-may-cry)
+**Roxas May Cry** is roxas’s kingdom hearts ii final mix campaign, through the late game, the ending, and the postgame. version 1.3.1 lets you play as roxas or unhooded kh3 xion, both with roxas’s moveset. switch looks at save points or in the cheats menu. holo-missions, critical, and less than nothing are included.
+[download 1.3.1](https://rmc-download.dexedrne.workers.dev/roxasmaycry-1.3.1.zip) · [setup and source](https://github.com/dexedrne/roxas-may-cry)
 
 pc, installed with the [OpenKH](https://github.com/OpenKH/OpenKh) mods manager. no game files get passed around: the release makes the mod from the copy of the game you own.
 
