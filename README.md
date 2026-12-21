@@ -2,7 +2,7 @@ i make browser games, 3d radbros and tools for people who run coding agents on t
 
 i dont believe in gatekeeping
 
-[games](#games) · [tools](#tools) · [kingdom hearts mods](#kingdom-hearts-mods) · [vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
+[games](#games) · [toolbox](https://dexedrne.github.io/tools/) · [kingdom hearts mods](#kingdom-hearts-mods) · [vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
 
 <p align="center"><a href="https://vyvanse.beer"><img src="https://vyvanse.beer/img/radbros/radbro-3710.webp" alt="Radbro #3710" height="240"></a></p>
 
@@ -78,6 +78,8 @@ all free, in the browser, keyboard or controller.
 spidertag and radpayne run on [react-three-game](https://prnth.com/react-three-game/) by prnth. the miladys in them (and the villagers coming to radquest, remilio included) are [pockit](https://github.com/prnthh/Pockit) miladys by prnth, used with his permission.
 
 ### tools
+
+[browse all 14 tools in one place ↗](https://dexedrne.github.io/tools/)
 
 i run a lot of coding sessions on one laptop. sometimes the hardest part is finding which checkout has the fix and figuring out where the last 20 gigs went.
 
