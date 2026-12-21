@@ -1,8 +1,8 @@
-i make browser games and 3d radbros. the games are free to play and the radbros are free to use.
+i make browser games, 3d radbros and tools for people who run coding agents on their own computers. the games are free to play and the radbros are free to use.
 
 i dont believe in gatekeeping
 
-[vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
+[games](#games) · [tools](#tools) · [kingdom hearts mods](#kingdom-hearts-mods) · [vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
 
 <p align="center"><a href="https://vyvanse.beer"><img src="https://vyvanse.beer/img/radbros/radbro-3710.webp" alt="Radbro #3710" height="240"></a></p>
 
@@ -79,7 +79,22 @@ spidertag and radpayne run on [react-three-game](https://prnth.com/react-three-g
 
 ### tools
 
-stuff i made because i kept running into the same problems building games on my phone and laptop.
+i run a lot of coding sessions on one laptop. sometimes the hardest part is finding which checkout has the fix and figuring out where the last 20 gigs went.
+
+**ai agents and git** · [download git-leftovers and agent-du](https://github.com/dexedrne/agent-tools/releases/latest)
+
+- [git-leftovers](https://github.com/dexedrne/agent-tools#find-the-edit-you-nearly-missed) · find unfinished edits and commits you might lose before you clean up git worktrees.
+- [agent-du](https://github.com/dexedrne/agent-tools#count-local-agent-files) · see how much disk space codex and claude code use without reading your chats.
+- [agenttraffic](https://github.com/dexedrne/agenttraffic) · reserve files or a deployment slot so two coding sessions can work around each other.
+- [git release privacy](https://github.com/dexedrne/git-release-privacy) · check git history, builds and zips for private terms before publishing.
+
+**linux and laptops**
+
+- [heatguard](https://github.com/dexedrne/heatguard) · make heavy jobs wait for your laptop to cool down.
+- [pocket tools](https://github.com/dexedrne/pocket-tools) · run chromium with software rendering, move files between machines and manage memory pressure.
+- [wl-kvm-bridge](https://github.com/dexedrne/wl-kvm-bridge) · share one keyboard and mouse between a wayland laptop and other machines.
+- [ryzen tiers](https://github.com/dexedrne/ryzen-tiers) · adjust power and thermal settings on a ryzen laptop.
+- [lilac rice](https://github.com/dexedrne/lilac-rice) · my hyprland setup with quickshell widgets and waybar layouts.
 
 **phones and web games**
 
@@ -88,12 +103,6 @@ stuff i made because i kept running into the same problems building games on my 
 - [touch lab](https://github.com/dexedrne/touch-lab) · check missed taps and screen edges with [ghosttap and edge check](https://vyvanse.beer/tools/).
 - [iphone duo pwa fix](https://github.com/dexedrne/iphone-duo-pwa-fix) · a tiny script for the 84px bar on the unfolded screen.
 - [pwa launch check](https://github.com/dexedrne/pwa-launch-check) · find out which build your home screen icon actually opened.
-
-**terminal**
-
-- [heatguard](https://github.com/dexedrne/heatguard) · queue heavy jobs around your linux laptop’s temperature.
-- [agenttraffic](https://github.com/dexedrne/agenttraffic) · keep two coding sessions from working on the same files at once.
-- [git release privacy](https://github.com/dexedrne/git-release-privacy) · check git history, builds and zips for private terms before publishing.
 
 ### kingdom hearts mods
 
