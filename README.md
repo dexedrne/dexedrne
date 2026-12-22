@@ -2,7 +2,7 @@ i make browser games, 3d radbros and tools for people who run coding agents on t
 
 i dont believe in gatekeeping
 
-[games](#games) · [toolbox](https://dexedrne.github.io/tools/) · [kingdom hearts mods](#kingdom-hearts-mods) · [vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
+[games](#games) · [toolbox · 22 free tools](https://dexedrne.github.io/tools/) · [kingdom hearts mods](#kingdom-hearts-mods) · [vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
 
 <p align="center"><a href="https://vyvanse.beer"><img src="https://vyvanse.beer/img/radbros/radbro-3710.webp" alt="Radbro #3710" height="240"></a></p>
 
@@ -79,14 +79,22 @@ spidertag and radpayne run on [react-three-game](https://prnth.com/react-three-g
 
 ### tools
 
-[browse all 14 tools in one place ↗](https://dexedrne.github.io/tools/)
+[browse all 22 free tools ↗](https://dexedrne.github.io/tools/) · [download the 10 agent tools](https://github.com/dexedrne/agent-tools/archive/refs/heads/main.zip) · [agent setup guide](https://github.com/dexedrne/agent-tools/blob/main/AGENT-GUIDE.md)
 
-i run a lot of coding sessions on one laptop. sometimes the hardest part is finding which checkout has the fix and figuring out where the last 20 gigs went.
+i run a lot of coding sessions on one laptop. i wanted to stop sending entire files to an agent just to ask about one function, or finding out two sessions started the same build.
 
-**ai agents and git** · [download git-leftovers and agent-du](https://github.com/dexedrne/agent-tools/releases/latest)
+**[10 tools for coding agents](https://github.com/dexedrne/agent-tools)** · python 3.10+, no pip install
 
+- [agent-budget](https://github.com/dexedrne/agent-tools#check-a-prompt-for-repeated-text) · spot repeated lines and estimate tokens without printing the prompt.
+- [agent-map](https://github.com/dexedrne/agent-tools#find-a-python-definition) + [agent-pack](https://github.com/dexedrne/agent-tools#send-only-the-source-lines-you-need) · find a python function and grab just those lines.
+- [agent-log](https://github.com/dexedrne/agent-tools#shorten-noisy-logs) · shorten long test logs and keep the exit code.
+- [agent-batch](https://github.com/dexedrne/agent-tools#preview-a-queue-of-jobs) + [agent-run](https://github.com/dexedrne/agent-tools#check-a-linux-machine-before-starting-a-job) · preview a job list, skip duplicates and check linux memory and disk space before starting.
+- [agent-handoff](https://github.com/dexedrne/agent-tools#hand-a-task-to-another-session) + [agent-clean](https://github.com/dexedrne/agent-tools#find-old-worktrees-and-build-output) · leave a note for the next session and flag old worktrees or builds without deleting anything.
 - [git-leftovers](https://github.com/dexedrne/agent-tools#find-the-edit-you-nearly-missed) · find unfinished edits and commits you might lose before you clean up git worktrees.
 - [agent-du](https://github.com/dexedrne/agent-tools#count-local-agent-files) · see how much disk space codex and claude code use without reading your chats.
+
+**coordinating and publishing**
+
 - [agenttraffic](https://github.com/dexedrne/agenttraffic) · reserve files or a deployment slot so two coding sessions can work around each other.
 - [git release privacy](https://github.com/dexedrne/git-release-privacy) · check git history, builds and zips for private terms before publishing.
 
