@@ -2,7 +2,7 @@ i make browser games, 3d radbros and tools for people who run coding agents on t
 
 i dont believe in gatekeeping
 
-[games](#games) · [toolbox · 23 free tools](https://dexedrne.github.io/tools/) · [kingdom hearts mods](#kingdom-hearts-mods) · [vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
+[games](#games) · [toolbox · 24 free tools](https://dexedrne.github.io/tools/) · [kingdom hearts mods](#kingdom-hearts-mods) · [vyvanse.beer](https://vyvanse.beer) · [x.com/dexedrne](https://x.com/dexedrne)
 
 <p align="center"><a href="https://vyvanse.beer"><img src="https://vyvanse.beer/img/radbros/radbro-3710.webp" alt="Radbro #3710" height="240"></a></p>
 
@@ -79,7 +79,7 @@ spidertag and radpayne run on [react-three-game](https://prnth.com/react-three-g
 
 ### tools
 
-[browse all 23 free tools ↗](https://dexedrne.github.io/tools/) · [download the 10 agent tools](https://github.com/dexedrne/agent-tools/archive/refs/heads/main.zip) · [agent setup guide](https://github.com/dexedrne/agent-tools/blob/main/AGENT-GUIDE.md)
+[browse all 24 free tools ↗](https://dexedrne.github.io/tools/) · [download the 10 agent tools](https://github.com/dexedrne/agent-tools/archive/refs/heads/main.zip) · [agent setup guide](https://github.com/dexedrne/agent-tools/blob/main/AGENT-GUIDE.md)
 
 i run a lot of coding sessions on one laptop. i wanted to stop sending entire files to an agent just to ask about one function, or finding out two sessions started the same build.
 
