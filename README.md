@@ -23,9 +23,9 @@ free, in the browser, keyboard or controller.
 - [RadPayne](https://radpayne.vyvanse.beer): bullet-time noir shooter told in rhyming comic panels ([source](https://github.com/dexedrne/radpayne)). the harder cut is [RetardioPayne](https://retardiopayne.vyvanse.beer).
 - [SPIDERTAG](https://spidertag.vyvanse.beer): swing the neon rooftops on webs. tag a friend or bots, or chase the radbro who swiped your bag ([source](https://github.com/dexedrne/radrun)).
 
-more: [RADTAP](https://radtap.vyvanse.beer) (rhythm) · [RADBRAWL](https://radbrawl.vyvanse.beer) (up to four on one screen) · [RADBONK](https://radbonk.vyvanse.beer) (survivor-like)
+more: [RADTAP](https://radtap.vyvanse.beer) (rhythm) · [RADBRAWL](https://radbrawl.vyvanse.beer) (platform fighter, up to four on one screen) · [RADBONK](https://radbonk.vyvanse.beer) (survivor-like)
 
-still early: [RadZombies](https://radzombies.vyvanse.beer) · [ZombieTardio](https://zombietardio.vyvanse.beer) · [RBGO](https://rbgo.vyvanse.beer) · [RadOps](https://radops.vyvanse.beer) · [RAD FIGHTER](https://radfighter.vyvanse.beer) · [RadQuest](https://radquest.vyvanse.beer) · [RADCRAFT](https://radcraft.vyvanse.beer) · [BROGATE](https://brogate.vyvanse.beer)
+still early: [RadZombies](https://radzombies.vyvanse.beer) (zombies) · [ZombieTardio](https://zombietardio.vyvanse.beer) (the same with retardios) · [RBGO](https://rbgo.vyvanse.beer) (plant or defuse the bomb) · [RadOps](https://radops.vyvanse.beer) (team deathmatch) · [RAD FIGHTER](https://radfighter.vyvanse.beer) (one on one) · [RadQuest](https://radquest.vyvanse.beer) (village rpg) · [RADCRAFT](https://radcraft.vyvanse.beer) (block world) · [BROGATE](https://brogate.vyvanse.beer) (party rpg)
 
 ### kingdom hearts
 
@@ -36,7 +36,7 @@ still early: [RadZombies](https://radzombies.vyvanse.beer) · [ZombieTardio](htt
 
 - [Friends May Cry](https://dexedrne.github.io/friends-may-cry/) (preview): xion and axel with their own moves, and an arena for practice and versus.
 - [NMC Fixed](https://github.com/dexedrne/NMC-Fixed): the original nobody may cry, repaired to the end.
-- on iphone: [kh2](https://github.com/dexedrne/nmc-recomp) and [358/2 days](https://github.com/dexedrne/khdays-port/tree/ios), built from your own copy. days also has a [pc port](https://github.com/dexedrne/khdays-port).
+- on iphone, built from your own copy: [kh2](https://github.com/dexedrne/nmc-recomp) and [358/2 days](https://github.com/dexedrne/khdays-port/tree/ios), a fork of [yokimitsuro's pc port](https://github.com/Yokimitsuro/khdays-port).
 - [move a ps2 save to steam](https://github.com/dexedrne/kh2fm-save-converter)
 - for modders: [nmc decomposed](https://github.com/dexedrne/nmc-decomposed) · [progress flag compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler) · [arena development](https://github.com/dexedrne/kh-arena)
 
@@ -50,14 +50,14 @@ the 3d crew is under the [viral public license](https://viralpubliclicense.org/V
 
 ### tools and code
 
-- [agent-tools](https://github.com/dexedrne/agent-tools): small python scripts for coding agents. send less text, skip duplicate jobs, find edits you nearly lost.
-- [agenttraffic](https://github.com/dexedrne/agenttraffic): two coding sessions in one project without getting in each other's way.
-- [git-release-privacy](https://github.com/dexedrne/git-release-privacy): check git history, builds and zips for private terms before publishing.
+- [agent-tools](https://github.com/dexedrne/agent-tools): ten small python scripts for coding agents. send less text, skip duplicate jobs, find edits you nearly lost.
+- [agenttraffic](https://github.com/dexedrne/agenttraffic): run two coding sessions in one project without them getting in each other's way.
+- [git-release-privacy](https://github.com/dexedrne/git-release-privacy): check git history, builds and zips for your private words before you publish.
 - [solana-wallet-trace](https://github.com/dexedrne/solana-wallet-trace): who sold, where the supply came from and where the money went.
-- linux laptops: [heatguard](https://github.com/dexedrne/heatguard) · [pocket-tools](https://github.com/dexedrne/pocket-tools) · [wl-kvm-bridge](https://github.com/dexedrne/wl-kvm-bridge) · [ryzen-tiers](https://github.com/dexedrne/ryzen-tiers)
-- phones and web games: [icon-fit](https://github.com/dexedrne/icon-fit) · [return-trip](https://github.com/dexedrne/return-trip) · [touch-lab](https://github.com/dexedrne/touch-lab) · [pwa-launch-check](https://github.com/dexedrne/pwa-launch-check) · [iphone-duo-pwa-fix](https://github.com/dexedrne/iphone-duo-pwa-fix) · [raddeck](https://vyvanse.beer/raddeck/)
-- [txra](https://github.com/dexedrne/txra-decomp): tokyo xtreme racer advance, decompiled. the source rebuilds the gba cartridge byte for byte.
-- [lilac-rice](https://github.com/dexedrne/lilac-rice): my hyprland setup.
+- linux laptops: [heatguard](https://github.com/dexedrne/heatguard) (jobs wait until the cpu is cool) · [ryzen-tiers](https://github.com/dexedrne/ryzen-tiers) (a cooler amd laptop) · [pocket-tools](https://github.com/dexedrne/pocket-tools) (four shell scripts) · [wl-kvm-bridge](https://github.com/dexedrne/wl-kvm-bridge) (one keyboard and mouse for several computers)
+- phones and web games: [touch-lab](https://github.com/dexedrne/touch-lab) (find blocked taps) · [return-trip](https://github.com/dexedrne/return-trip) (what changed after switching apps) · [icon-fit](https://github.com/dexedrne/icon-fit) (app icons) · [pwa-launch-check](https://github.com/dexedrne/pwa-launch-check) (which build is running) · [iphone-duo-pwa-fix](https://github.com/dexedrne/iphone-duo-pwa-fix) (the gap on the right) · [raddeck](https://vyvanse.beer/raddeck/) (game launcher)
+- [txra](https://github.com/dexedrne/txra-decomp): tokyo xtreme racer advance (gba), decompiled, with native windows, linux and iphone builds. bring your own cartridge dump.
+- [lilac-rice](https://github.com/dexedrne/lilac-rice): my hyprland setup, a layer on top of jakoolit's dots.
 
 what each tool does: [the toolbox](https://dexedrne.github.io/tools/)
 
