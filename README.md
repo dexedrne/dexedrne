@@ -29,6 +29,8 @@ still early: [RadZombies](https://radzombies.vyvanse.beer) (zombies) · [ZombieT
 
 ### kingdom hearts
 
+some gatekeepers out here played a whole series about opening doors and came away rooting for the lock.
+
 [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry#download): play kingdom hearts ii final mix as roxas or unhooded xion, through the ending and the postgame. for the steam version.
 
 > **a note from me**<br>
