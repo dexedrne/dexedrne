@@ -35,10 +35,9 @@ still early: [RadZombies](https://radzombies.vyvanse.beer) (zombies) · [ZombieT
 > i've burnt an unbelievable amount of time, money and my own health on this. it's here, it's available and it's free. no paywall, no early access. thanks for playing.
 
 - [Friends May Cry](https://dexedrne.github.io/friends-may-cry/) (preview): xion and axel with their own moves, and an arena for practice and versus.
-- [NMC Fixed](https://github.com/dexedrne/NMC-Fixed): the original nobody may cry, repaired to the end.
 - on iphone, built from your own copy: [kh2](https://github.com/dexedrne/nmc-recomp) and [358/2 days](https://github.com/dexedrne/khdays-port/tree/ios), a fork of [yokimitsuro's pc port](https://github.com/Yokimitsuro/khdays-port).
 - [move a ps2 save to steam](https://github.com/dexedrne/kh2fm-save-converter)
-- for modders: [nmc decomposed](https://github.com/dexedrne/nmc-decomposed) · [progress flag compiler](https://github.com/dexedrne/KH2-Progress-Flag-Compiler) · [arena development](https://github.com/dexedrne/kh-arena)
+- for modders: [nmc decomposed](https://github.com/dexedrne/nmc-decomposed) · [arena development](https://github.com/dexedrne/kh-arena)
 
 ### 3d radbros
 
