@@ -37,8 +37,8 @@ some people in the kh modding scene are all about community until you ask for a 
 > i've burnt an unbelievable amount of time, money and my own health on this. it's here, it's available and it's free. no paywall, no early access. thanks for playing.
 
 - [Friends May Cry](https://dexedrne.github.io/friends-may-cry/) (preview): xion and axel with their own moves, and an arena for practice and versus.
-- [KHDMC for garry’s mod](https://github.com/dexedrne/KHDMC/releases/tag/khdmc-v0.7.0) (preview) — my fork of [GMODHearts](https://github.com/cristinathegamer056/GMODHearts). try roxas, xion, axel or kairi with different combos, guard cancels and aerial recovery. tap jump after knockback to get back into an air combo.
-- [KHDMC Tools](https://github.com/dexedrne/KHDMC/releases/tag/khdmc-tools-v1.6.0) — tune a fighter, script a fight and replay it one hit at a time. try air comeback to practice recovery timing. runs offline in your browser without garry’s mod. export your build to lua.
+- [KHDMC for garry’s mod](https://github.com/dexedrne/KHDMC/releases/tag/khdmc-v0.8.0) (preview) — my fork of [GMODHearts](https://github.com/cristinathegamer056/GMODHearts). try roxas, xion, axel or kairi with different combos, guard cancels and aerial recovery. after knockback, jump to recover or use retaliating slash to start an air combo.
+- [KHDMC Tools](https://github.com/dexedrne/KHDMC/releases/tag/khdmc-tools-v1.7.0) — tune a fighter, script a fight and replay it one hit at a time. try spin link and slam link to practice both slash timings. runs offline in your browser without garry’s mod. export your build to lua.
 - on iphone, built from your own copy: [kh2](https://github.com/dexedrne/nmc-recomp) and [358/2 days](https://github.com/dexedrne/khdays-port/tree/ios), a fork of [yokimitsuro's pc port](https://github.com/Yokimitsuro/khdays-port).
 - [move a ps2 save to steam](https://github.com/dexedrne/kh2fm-save-converter)
 - for modders: [nmc decomposed](https://github.com/dexedrne/nmc-decomposed) · [arena development](https://github.com/dexedrne/kh-arena)
