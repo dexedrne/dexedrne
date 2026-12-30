@@ -38,7 +38,7 @@ some people in the kh modding scene are all about community until you ask for a 
 
 - [Friends May Cry](https://dexedrne.github.io/friends-may-cry/) (preview): xion and axel with their own moves, and an arena for practice and versus.
 - [KHDMC for garry’s mod](https://github.com/dexedrne/KHDMC/releases/tag/khdmc-v0.16.0) (preview) — my fork of [GMODHearts](https://github.com/cristinathegamer056/GMODHearts). try roxas, xion, axel or kairi with different combos, guard cancels and aerial recovery. open with slapshot up close or turn a late block during flash step into counterguard.
-- [KHDMC Combat Tools](https://github.com/dexedrne/KHDMC/releases/tag/khdmc-tools-v1.51.0) — open source editor for local OpenKH mods. tune Drive costs and Anti Form odds, replay combos, spells and recovery items, and edit hitboxes, enemy behavior, spawn waves and Keyblade swaps.
+- [KHDMC Combat Tools](https://github.com/dexedrne/KHDMC/releases/tag/khdmc-tools-v1.52.0) — open source editor for local OpenKH mods. tune enemy action timing and Drive costs, replay combos and spells, and edit hitboxes, spawn waves and Keyblade swaps.
 - on iphone, built from your own copy: [kh2](https://github.com/dexedrne/nmc-recomp) and [358/2 days](https://github.com/dexedrne/khdays-port/tree/ios), a fork of [yokimitsuro's pc port](https://github.com/Yokimitsuro/khdays-port).
 - [move a ps2 save to steam](https://github.com/dexedrne/kh2fm-save-converter)
 - for modders: [KH2 patch sources](https://github.com/dexedrne/nmc-decomposed) · [arena development](https://github.com/dexedrne/kh-arena)
