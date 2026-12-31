@@ -1,4 +1,4 @@
-i make browser games, kingdom hearts mods, 3d radbros and tools for people who run coding agents on their own computers. the games are free to play and the radbros are free to use.
+i make browser games, kingdom hearts mods, 3d radbros, desktop pets and tools for people who run coding agents on their own computers. the games are free to play and the radbros are free to use.
 
 i dont believe in gatekeeping
 
@@ -42,6 +42,16 @@ some people in the kh modding scene are all about community until you ask for a 
 - on iphone, built from your own copy: [kh2](https://github.com/dexedrne/nmc-recomp) and [358/2 days](https://github.com/dexedrne/khdays-port/tree/ios), a fork of [yokimitsuro's pc port](https://github.com/Yokimitsuro/khdays-port).
 - [move a ps2 save to steam](https://github.com/dexedrne/kh2fm-save-converter)
 - for modders: [KH2 patch sources](https://github.com/dexedrne/nmc-decomposed) · [arena development](https://github.com/dexedrne/kh-arena)
+
+### desktop pets
+
+[![eight animated 3d radbros](https://raw.githubusercontent.com/dexedrne/radbro-desktop-pet/main/docs/crew.gif)](https://github.com/dexedrne/radbro-desktop-pet)
+
+i turned eight radbros and four retardios into 3d desktop pets. they can track coin prices or a public wallet. you can also violently fling them across the screen.
+
+each one has nine animations. right-click to write your own lines, turn off the hearts or let him nap in peace.
+
+[radbro desktop pet](https://github.com/dexedrne/radbro-desktop-pet) · retardio desktop pet is private for now
 
 ### 3d radbros
 
