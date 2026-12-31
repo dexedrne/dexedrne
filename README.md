@@ -45,7 +45,7 @@ some people in the kh modding scene are all about community until you ask for a 
 
 ### 3d radbros
 
-<p align="center"><a href="https://vyvanse.beer/#crew"><img src="img/crew.webp" alt="the crew in 3d: seven radbros and four retardios" width="100%"></a></p>
+<p align="center"><a href="https://vyvanse.beer/#crew"><img src="img/crew.webp" alt="the crew in 3d: eight radbros and four retardios" width="100%"></a></p>
 
 rigged and animated (the radbros used with the radbro webring dev's permission). put them in your game, render them, remix them, sell them. [pick one](https://vyvanse.beer/#crew) · [turn them around](https://dexedrne.github.io/radbros-3d/) · [ten of them in one zip](https://github.com/dexedrne/dexedrne.github.io/releases/download/crew-rig-fixes-2026-12-06/crew-3d-all-ten.zip)
 
