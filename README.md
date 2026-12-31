@@ -51,7 +51,7 @@ i turned eight radbros and four retardios into 3d desktop pets. they can track c
 
 each one has nine animations. right-click to write your own lines, turn off the hearts or let him nap in peace.
 
-[radbro desktop pet](https://github.com/dexedrne/radbro-desktop-pet) · retardio desktop pet is private for now
+[radbro desktop pet](https://github.com/dexedrne/radbro-desktop-pet) · [retardio desktop pet](https://github.com/dexedrne/retardio-desktop-pet)
 
 ### 3d radbros
 
