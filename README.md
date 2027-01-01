@@ -49,7 +49,7 @@ some people in the kh modding scene are all about community until you ask for a 
 
 i turned eight radbros and four retardios into 3d desktop pets. they can track coin prices or a public wallet. you can also violently fling them across the screen.
 
-each one has 15 animations. play some music and they’ll shuffle through [six dances](https://github.com/dexedrne/radbro-desktop-pet#dance-to-music). right-click to write your own lines, turn off the hearts or let him nap in peace.
+each one has 19 animations. play some music and they’ll shuffle through [ten dances](https://github.com/dexedrne/radbro-desktop-pet#dance-to-music). right-click to write your own lines, turn off the hearts or let him nap in peace.
 
 [radbro desktop pet](https://github.com/dexedrne/radbro-desktop-pet) · [retardio desktop pet](https://github.com/dexedrne/retardio-desktop-pet)
 
